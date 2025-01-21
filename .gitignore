@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*-messages.txt
+discord-channel-messages.txt
+fine_tuning_data.jsonl
+.vscode/
+.idea/ 
