@@ -1,0 +1,21 @@
+{
+  "name": "alinbot-voice",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env voice/bot.js",
+    "test": "node --test voice/*.test.js",
+    "setup": "node voice/setup.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "0.19.2",
+    "@evan/opus": "1.0.3",
+    "discord.js": "14.29.0",
+    "openai": "6.49.0",
+    "sherpa-onnx-node": "2.0.4",
+    "ws": "8.23.4"
+  }
+}
