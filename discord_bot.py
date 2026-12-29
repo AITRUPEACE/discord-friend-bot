@@ -22,7 +22,6 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 last_message_times = {}
 
 openai.api_key = os.getenv('OPENAI_API_KEY')
-print(openai.api_key)
 
 fine_tuned_model = os.getenv('ALINBOT2K4_MODEL')
 
